@@ -1,6 +1,6 @@
 import "dotenv/config";
 import { createClient } from "redis";
-import { env } from "./utils/env.js";
+import { env } from "./src/utils/env.js";
 
 export type EngineCommandType =
   | "create_order"
